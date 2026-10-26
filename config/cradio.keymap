@@ -57,8 +57,8 @@
         right_layer {
             bindings = <
         //╭──────────┬──────────┬──────────┬──────────┬──────────╮   ╭──────────┬──────────┬──────────┬──────────┬──────────╮
-        //│ INSERT   │  1       │  2       │  3       │          │   │ HOME     │ PAGE UP  │ PAGE DN  │ END      │  :       │
-            &kp INS    &kp N1     &kp N2     &kp N3     &trans         &kp HOME   &kp PG_UP  &kp PG_DN  &kp END    &kp COLON
+        //│ INSERT   │  1       │  2       │  3       │ ASSISTANT│   │ HOME     │ PAGE UP  │ PAGE DN  │ END      │  :       │
+            &kp INS    &kp N1     &kp N2     &kp N3     &kp LG(LA(V))  &kp HOME   &kp PG_UP  &kp PG_DN  &kp END    &kp COLON
         //├──────────┼──────────┼──────────┼──────────┼──────────┤   ├──────────┼──────────┼──────────┼──────────┼──────────┤
         //│ PASTE   q │  4       │  5       │  6       │          │   │ LEFT     │ DOWN     │ UP       │ RIGHT    │  ;       │
             &kp LC(V)  &kp N4     &kp N5     &kp N6     &kp TAB         &kp LEFT   &kp DOWN   &kp UP   &kp RIGHT   &kp SEMI
