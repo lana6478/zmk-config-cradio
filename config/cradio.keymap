@@ -10,8 +10,15 @@
 #define HRML(k1,k2,k3,k4) &ht LSHFT k1  &ht LALT k2  &ht LCTRL k3  &ht LGUI k4
 #define HRMR(k1,k2,k3,k4) &ht RGUI k1  &ht RCTRL k2  &ht RALT k3  &ht RSHFT k4
 
-// Tap then quickly hold a layer-tap key to repeat its key (e.g. hold-to-delete with Backspace)
+// Layer-tap keys (Enter / Backspace thumbs)
+// - hold-preferred: the layer turns on as soon as another key is pressed while the
+//   thumb is down, so "hold layer key, press Ctrl/Shift thumb, let go of the layer key"
+//   works even when done quickly (before, doing it under 200ms sent Enter/Backspace + Space)
+// - require-prior-idle-ms: if pressed straight after typing another key, always a plain tap
+// - quick-tap-ms: tap then quickly hold to repeat the key (e.g. hold-to-delete with Backspace)
 &lt {
+    flavor = "hold-preferred";
+    require-prior-idle-ms = <150>;
     quick-tap-ms = <200>;
 };
 
